@@ -55,6 +55,18 @@ st.markdown("""
         padding: 1rem;
         margin: 1rem 0;
     }
+    .maroon-text {
+        color: #800000;
+        font-weight: bold;
+    }
+    .maroon-text-light {
+        color: #A0522D;
+        font-weight: normal;
+    }
+    .maroon-text-dark {
+        color: #5D0000;
+        font-weight: bold;
+    }
 </style>
 """, unsafe_allow_html=True)
 
@@ -107,6 +119,13 @@ def main():
             st.write(f"**Classes:** {info['n_classes']}")
             st.write(f"**Features:** {len(info['features'])}")
             
+            # Important note with maroon text
+            st.markdown("""
+            <div style="margin: 1rem 0;">
+                <p class="maroon-text-dark">📌 Model Status: Ready for Prediction</p>
+            </div>
+            """, unsafe_allow_html=True)
+            
             # Feature importance
             st.subheader("Feature Importance")
             try:
@@ -143,6 +162,10 @@ def main():
         3. **Get Prediction**: Click "Predict Mental Health Status" to get results
         4. **View Results**: See the prediction, confidence, and probability distribution
         
+        <div style="margin: 1rem 0;">
+            <p class="maroon-text">⚠️ Important: Please ensure all fields are filled correctly for accurate predictions.</p>
+        </div>
+        
         ## 🔍 Features Used
         
         The model uses the following features to make predictions:
@@ -155,7 +178,7 @@ def main():
         - **Happiness Index**: Happiness index score (1-10)
         - **Gender**: Gender (Male/Female/Other)
         - **Social Media Platform**: Primary social media platform
-        """)
+        """, unsafe_allow_html=True)
         
         return
     
@@ -257,6 +280,13 @@ def main():
                 # Display results
                 st.header("🎯 Prediction Results")
                 
+                # Important note with maroon text
+                st.markdown("""
+                <div style="margin: 1rem 0;">
+                    <p class="maroon-text-dark">📊 Analysis Complete - Results Below</p>
+                </div>
+                """, unsafe_allow_html=True)
+                
                 # Main prediction card
                 col1, col2, col3 = st.columns([1, 2, 1])
                 
@@ -326,8 +356,8 @@ def main():
     # Warning disclaimer
     st.markdown("""
     <div class="warning-box">
-        <h4>⚠️ Important Disclaimer</h4>
-        <p>This application is for educational and research purposes only. 
+        <h4 class="maroon-text">⚠️ Important Disclaimer</h4>
+        <p class="maroon-text-light">This application is for educational and research purposes only. 
         The predictions should not be used as a substitute for professional 
         mental health diagnosis or treatment. If you have concerns about your 
         mental health, please consult with a qualified healthcare professional.</p>
@@ -343,8 +373,9 @@ def get_interpretation(result):
     probabilities = result['probabilities']
     
     interpretation = f"""
-    Based on the input data, the model predicts a **{prediction}** mental health status 
-    with {confidence:.1%} confidence.
+    <div class="maroon-text-dark">📋 Analysis Summary:</div>
+    <p>Based on the input data, the model predicts a **{prediction}** mental health status 
+    with {confidence:.1%} confidence.</p>
     
     """
     
