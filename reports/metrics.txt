@@ -1,0 +1,8 @@
+Model Training Report - 2025-10-20 13:08:45
+==================================================
+
+Accuracy: 0.9600
+F1 Score: 0.9550
+ROC AUC: 0.9967
+
+Classification Report:
