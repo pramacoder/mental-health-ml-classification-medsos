@@ -1,0 +1,39 @@
+============================================================
+HAPPINESS INDEX PREDICTION - EVALUATION REPORT
+============================================================
+
+MODEL COMPARISON
+------------------------------------------------------------
+                  Model     RMSE      MAE       R²      MAPE
+          kNN Regressor 0.922605 0.708000 0.641691  9.322460
+      Linear Regression 0.963717 0.809726 0.609046 10.548882
+Random Forest Regressor 1.013229 0.778875 0.567842 10.465267
+
+BEST MODEL
+------------------------------------------------------------
+Model: kNN Regressor
+RMSE:  0.9226
+MAE:   0.7080
+R²:    0.6417
+MAPE:  9.3225%
+
+DETAILED METRICS
+------------------------------------------------------------
+
+kNN Regressor:
+  RMSE: 0.9226
+  MAE:  0.7080
+  R²:   0.6417
+  MAPE: 9.3225%
+
+Linear Regression:
+  RMSE: 0.9637
+  MAE:  0.8097
+  R²:   0.6090
+  MAPE: 10.5489%
+
+Random Forest Regressor:
+  RMSE: 1.0132
+  MAE:  0.7789
+  R²:   0.5678
+  MAPE: 10.4653%
