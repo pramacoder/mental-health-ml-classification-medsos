@@ -79,3 +79,9 @@ logs/
 HOW_TO_ADD_DATASETS.md
 INTERPRETASI_HASIL_EVALUASI.md
 WORKFLOW.md
+
+# Large files and artifacts
+artefak/
+california_housing.csv
+visuaisasi_data_harga_rumah.ipynb
+visuaisasi_data_harga_rumah_python.py
